@@ -154,8 +154,8 @@ total sub array=15
 
   Output: maxsum=30
 
-- [kadansalgorithm.java](./kadansalgorithm.java)
-  
+- [maxsubarraywithkadansalgorithm.java](./maxsubarraywithkadansalgorithm.java)
+    
 This Java program finds the maximum sum of a contiguous subarray from a given array.
 It is implemented using two approaches to show how we can optimize the solution from O(n²) to O(n).
 

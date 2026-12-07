@@ -159,7 +159,6 @@ total sub array=15
 This Java program finds the maximum sum of a contiguous subarray from a given array.
 It is implemented using two approaches to show how we can optimize the solution from O(n²) to O(n).
 
-Input: `[-2, 1, -3, 4, -1, 2, 1, -5, 4]`
-
-Output: `6`
+Input: `[-1, -2, -3]`
+  Output: `-1`
 

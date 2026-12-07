@@ -154,7 +154,8 @@ total sub array=15
 
   Output: maxsum=30
   
-- Kadane's Algorithm - Maximum Subarray Sum
+- [Kadane's Algorithm].(Maximum Subarray Sum)
+
 This Java program finds the maximum sum of a contiguous subarray from a given array.
 It is implemented using two approaches to show how we can optimize the solution from O(n²) to O(n).
 

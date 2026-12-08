@@ -169,3 +169,11 @@ Input: `[-1, -2, -3]`
 
   Input: `[4, 2, 0, 6, 3, 2, 5]`
   Output: `11`
+- [buyandsellstocks.java](./buyandsellstocks.java)
+
+  Question: Given prices of a stock, find the maximum profit by buying on one day and selling on a later day.
+
+  Solution: Track the minimum buying price so far. For each price, calculate profit and update maximum profit if it is greater.
+
+  Input: `[7, 1, 5, 3, 6, 4]`
+  Output: `5`

@@ -178,7 +178,7 @@ Input: `[-1, -2, -3]`
   Input: `[7, 1, 5, 3, 6, 4]`
   Output: `5`
   
-- [checkdistinctvalue.java](./checkdistinctvalue.java)
+- [CheckDistinctValue.java](./CheckDistinctValue.java)
 
   Question: Given an array `nums`, check if any value appears at least twice.
 

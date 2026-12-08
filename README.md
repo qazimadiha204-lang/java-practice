@@ -186,7 +186,7 @@ Input: `[-1, -2, -3]`
 
   Input: `[7, 5, 1, 6, 4]`
   Output: `false`
-- [singlenumber.java](./singlenumber.java)
+- [distinctnumberusingsinglenumber.java](./distictnumberusingsinglenumber.java)
 
   Question: Given an array `nums` where every element appears twice except one element, find that single element.
 

@@ -1,4 +1,4 @@
-public static int checkdistinctnumberusingsinglevalue(int nums[]){
+public static int checkdistinctnumberusingsinglenumber(int nums[]){
     HashSet<Integer> set = new HashSet<>();
     for(int i = 0; i < nums.length; i++){
         if(set.contains(nums[i])){

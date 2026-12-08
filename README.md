@@ -177,3 +177,12 @@ Input: `[-1, -2, -3]`
 
   Input: `[7, 1, 5, 3, 6, 4]`
   Output: `5`
+  
+- [checkdistinctvalue.java](./checkdistinctvalue.java)
+
+  Question: Given an array `nums`, check if any value appears at least twice.
+
+  Solution: Store elements in a HashSet. If an element is already present in the set, return true, otherwise add it to the set.
+
+  Input: `[7, 5, 1, 6, 4]`
+  Output: `false`

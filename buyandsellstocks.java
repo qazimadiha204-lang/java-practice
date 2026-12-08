@@ -1,5 +1,5 @@
 mport java.util.*;
- class buyandsellstock {
+ class buyandsellstocks {
     public static int buyandsellstocks(int prices[]){
         int buyingprice=+Integer.MAX_VALUE;
         int maxprofit=0;

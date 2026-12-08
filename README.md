@@ -186,8 +186,9 @@ Input: `[-1, -2, -3]`
 
   Input: `[7, 5, 1, 6, 4]`
   Output: `false`
-- [checkdistinctnumberusingsinglenumber.java](./checkdistictnumberusingsinglenumber.java)
-
+  
+  **Code:** [checkdistinctnumberusingsinglenumber.java](./checkdistinctnumberusingsinglenumber.java)
+  
   Question: Given an array `nums` where every element appears twice except one element, find that single element.
 
   Solution: Store elements in a HashSet. If an element is already present, remove it, otherwise add it. At the end, the remaining element in the set is the answer.

@@ -161,4 +161,11 @@ It is implemented using two approaches to show how we can optimize the solution 
 
 Input: `[-1, -2, -3]`
   Output: `-1`
+- [trappedrainwater.java](./trappedrainwater.java)
 
+  Question: Given heights of bars, find how much rain water can be trapped.
+
+  Solution: Calculate left max and right max for each bar. Water trapped at each bar is `min(leftMax, rightMax) - height`.
+
+  Input: `[4, 2, 0, 6, 3, 2, 5]`
+  Output: `11`

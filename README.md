@@ -195,3 +195,12 @@ Input: `[-1, -2, -3]`
 
   Input: `[2, 2, 1]`
   Output: `1`
+
+**Code:** [searchinrotatedsortedarray.java](./searchinrotatedsortedarray.java)
+
+**Question:** Given a rotated sorted array `nums` and a `target`, find the index of target. If not found, return -1.
+
+**Solution:** Use Binary Search. Check which half (left or right) is sorted. If target lies in that sorted half, search there, otherwise search in the other half.
+
+**Input:** `nums = [4, 5, 6, 7, 0, 1, 2], target = 0`
+**Output:** `4`
